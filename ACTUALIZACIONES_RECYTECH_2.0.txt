@@ -1,0 +1,63 @@
+RECYTECH 2.0
+REGISTRO DE ACTUALIZACIONES
+
+Proyecto: Sistema de Recolección de Botellas PET
+Versión anterior: 1.1
+Versión actual: 2.0
+Fecha: 2 de diciembre de 2026
+
+DESCRIPCIÓN GENERAL
+
+RECYTECH 2.0 es una actualización del sistema original. Su objetivo principal fue mejorar la presentación visual, organizar las funciones y facilitar el uso de la aplicación.
+
+CAMBIOS Y MEJORAS REALIZADAS
+
+1. NUEVA INTERFAZ GRÁFICA
+
+* Se renovó el diseño visual de la aplicación.
+* Se mejoró la distribución de los elementos.
+* Se utilizaron colores más organizados y una presentación más limpia.
+* Se facilitaron la lectura y el acceso a las funciones.
+
+2. SISTEMA DE PESTAÑAS
+
+* Se incorporó una navegación mediante pestañas.
+* Se organizaron las secciones de estudiantes, entregas e historial, y reportes y herramientas.
+* Se evitó concentrar todas las funciones en una sola pantalla.
+
+3. ADMINISTRACIÓN DE ESTUDIANTES
+
+* Registro de nuevos estudiantes.
+* Edición de información.
+* Posibilidad de desactivar y reactivar estudiantes.
+* Conservación del historial de entregas.
+
+4. CONTROL DE ENTREGAS
+
+* Registro de nuevas entregas de botellas PET.
+* Consulta del historial.
+* Seguimiento del avance de cada estudiante.
+* Opción para administrar los registros de entregas.
+
+5. REPORTES Y HERRAMIENTAS
+
+* Consulta de estadísticas generales.
+* Generación de reportes.
+* Exportación de información a Excel y CSV.
+* Función de respaldo de la base de datos.
+
+6. MEJORAS GENERALES
+
+* Fecha y hora presentadas en español.
+* Mejor organización de la información.
+* Navegación más sencilla.
+* Mejor distribución de las funciones del sistema.
+
+RESULTADO DE LA ACTUALIZACIÓN
+
+El cambio de RECYTECH 1.1 a RECYTECH 2.0 representa una mejora en la organización, presentación y administración del sistema.
+
+La nueva versión conserva el propósito original del proyecto: facilitar el registro y seguimiento de la recolección de botellas PET, incorporando una interfaz más ordenada y nuevas herramientas de administración.
+
+RECYTECH
+RECICLA · REGISTRA · CUIDA EL PLANETA
